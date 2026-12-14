@@ -1,7 +1,7 @@
-PREP PATH, OFFLINE EDITION (version 2026-12-12)
+PREP PATH, OFFLINE EDITION (version 2026-12-13.2)
 
 WHAT IS IN THIS FOLDER
-  index.html             the whole tool: 320 questions, 30 lessons, hints, explanations
+  index.html             the whole tool: 328 questions, 30 lessons, hints, explanations
   sw.js                  lets the tool open with no internet after the first visit
   manifest.webmanifest   lets the tool be added to the Home Screen as an app
   icon-192.png, icon-512.png, apple-touch-icon.png   the app icon
@@ -39,5 +39,11 @@ SHARING PROGRESS WITH A PARENT, AND GETTING MORE QUESTIONS
 UPDATING THE TOOL
 Replace the files at the web address with the new ones. The iPad picks up the new
 version the next time it is opened while online. Progress is kept.
+
+KEEPING THE PAGE OUT OF SEARCH RESULTS
+index.html asks search engines not to list the page. For extra privacy, give the
+GitHub repository a name that is hard to guess. Anyone who has the address can
+still open the tool, but each visitor's progress stays on that visitor's own
+device, so nobody else's use can mix with the student's.
 
 The questions are original and are not official College Board questions.
